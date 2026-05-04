@@ -1,6 +1,63 @@
-     {%extends 'base.html'%}
-     {% block title %} MOVIE PAGE {% endblock %}
-     {% block content %}
-   <h1>this is home page</h1>
-     {% endblock %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Project</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
 
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">Food Site</a>
+    <div>
+      <a href="login.html" class="btn btn-outline-light">Login</a>
+      <a href="about.html" class="btn btn-outline-light">About</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-5">
+  <div class="row">
+
+    <!-- Card 1 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Pizza</h5>
+          <p class="card-text">Delicious Italian pizza with cheese.</p>
+          <a href="pizza.html" class="btn btn-primary">More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Burger</h5>
+          <p class="card-text">Juicy beef burger with vegetables.</p>
+          <a href="burger.html" class="btn btn-primary">More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Salad</h5>
+          <p class="card-text">Healthy and fresh salad.</p>
+          <a href="salad.html" class="btn btn-primary">More</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
